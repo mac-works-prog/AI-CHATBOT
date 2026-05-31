@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="logo">
+        AI Assistant
+    </div>
+
+    <button class="new-chat">
+        + New Chat
+    </button>
+
+    <div class="history">
+        <div class="history-item">Today's Chat</div>
+        <div class="history-item">Previous Chat</div>
+    </div>
+</div>
+
+<div class="main">
+
+    <div class="header">
+        <h2>AI Chat</h2>
+    </div>
+
+    <div id="chat-box" class="chat-box">
+
+        <div class="message bot">
+            Hello 👋<br>
+            How can I help you today?
+        </div>
+
+    </div>
+
+    <div class="input-area">
+
+        <textarea
+            id="user-input"
+            placeholder="Message AI..."
+            rows="1"></textarea>
+
+        <button id="send-btn">
+            Send
+        </button>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

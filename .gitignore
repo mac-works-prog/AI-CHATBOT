@@ -1,0 +1,6 @@
+chatbot.env
+database.db
+__pycache__/
+*.pyc
+venv/
+gemini_test.py
